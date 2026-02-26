@@ -31,7 +31,7 @@ export default function Navbar({ onOpenMenu }) {
       <div className="flex items-center justify-end gap-2 md:gap-4">
         {user ? (
           <span className="text-[10px] md:text-xs uppercase tracking-widest text-gray-300 font-medium">
-            {user.name}
+           Welcome, {user.name}!
           </span>
         ) : (
           <Link
