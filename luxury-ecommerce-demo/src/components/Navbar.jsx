@@ -19,19 +19,17 @@ export default function Navbar({ onOpenMenu }) {
         </button>
       </div>
 
-      <div className="flex-1 text-center">
-        <Link
-          to="/"
-          className="text-xl font-bold tracking-[0.2em] text-white hover:opacity-80 transition-opacity"
-        >
-          EPIC OG CLC.
-        </Link>
-      </div>
+      <Link
+        to="/"
+        className="text-2xl max-sm:text-sm font-bold tracking-[0.2em] text-white hover:opacity-80 transition-opacity"
+      >
+        EPIC OG COLLECTION.
+      </Link>
 
       <div className="flex items-center justify-end gap-2 md:gap-4">
         {user ? (
           <span className="text-[10px] md:text-xs uppercase tracking-widest text-gray-300 font-medium">
-           Welcome, {user.name}!
+            Welcome, {user.name}!
           </span>
         ) : (
           <Link
