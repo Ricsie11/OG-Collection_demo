@@ -59,7 +59,7 @@ export default function SideDrawer({ isOpen, onClose }) {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.1 + i * 0.1 }}
                     onClick={onClose}
-                    className="group flex items-center justify-between text-3xl md:text-3xl font-display font-light text-gray-400 hover:text-white transition-colors uppercase tracking-tight"
+                    className="group flex items-center justify-between text-2xl md:text-3xl font-display font-light text-gray-400 hover:text-white transition-colors uppercase tracking-tight"
                   >
                     <span className="group-hover:translate-x-4 transition-transform duration-300">
                       {link.name}
